@@ -2,4 +2,5 @@
   (version 7)
   (lib (name "easyeda2kicad")(type "KiCad")(uri "${KIPRJMOD}/libraries/easyeda2kicad.kicad_sym")(options "")(descr ""))
   (lib (name "1734035-3")(type "Legacy")(uri "${KIPRJMOD}/libraries/1734035-3.lib")(options "")(descr ""))
+  (lib (name "2026-02-17_14-50-56")(type "KiCad")(uri "${KIPRJMOD}/libraries/2026-02-17_14-50-56.kicad_sym")(options "")(descr ""))
 )

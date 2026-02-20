@@ -3,4 +3,5 @@
   (lib (name "easyeda2kicad")(type "KiCad")(uri "${KIPRJMOD}/libraries/easyeda2kicad.pretty")(options "")(descr ""))
   (lib (name "libraries")(type "KiCad")(uri "${KIPRJMOD}/libraries/mini_usb")(options "")(descr ""))
   (lib (name "hhkb_miniusb")(type "KiCad")(uri "${KIPRJMOD}/libraries/hhkb_miniusb.pretty")(options "")(descr ""))
+  (lib (name "footprints")(type "KiCad")(uri "${KIPRJMOD}/libraries/footprints.pretty")(options "")(descr ""))
 )
